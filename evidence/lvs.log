@@ -1,0 +1,933 @@
+[19:59:39] INFO     Starting a new run of the 'Classic' flow with    flow.py:647
+                    the tag 'parallel-lvs'.                                     
+[19:59:39] INFO     Starting…                                  sequential.py:327
+[19:59:39] INFO     Skipping step 'Verilator Lint'…            sequential.py:358
+[19:59:39] INFO     Skipping step 'Lint Timing Error Checker'… sequential.py:358
+[19:59:39] INFO     Skipping step 'Lint Errors Checker'…       sequential.py:358
+[19:59:39] INFO     Skipping step 'Lint Warnings Checker'…     sequential.py:358
+[19:59:39] INFO     Skipping step 'Generate JSON Header'…      sequential.py:358
+[19:59:39] INFO     Skipping step 'Synthesis'…                 sequential.py:358
+[19:59:39] INFO     Skipping step 'Unmapped Cells Checker'…    sequential.py:358
+[19:59:39] INFO     Skipping step 'Yosys Synth Checks'…        sequential.py:358
+[19:59:39] INFO     Skipping step 'Netlist Assign Statement    sequential.py:358
+                    Checker'…                                                   
+[19:59:39] INFO     Skipping step 'Check SDC Files'…           sequential.py:358
+[19:59:40] INFO     Skipping step 'Check Macro Instances'…     sequential.py:358
+[19:59:40] INFO     Skipping step 'STA (Pre-PnR)'…             sequential.py:358
+[19:59:40] INFO     Skipping step 'Floorplan Init'…            sequential.py:358
+[19:59:40] INFO     Skipping step 'Dump RC Values'…            sequential.py:358
+[19:59:40] INFO     Skipping step 'Check Antenna Properties of sequential.py:358
+                    Macros Pins in Their LEF Views'…                            
+[19:59:40] INFO     Skipping step 'Set Power Connections'…     sequential.py:358
+[19:59:40] INFO     Skipping step 'Manual Macro Placement'…    sequential.py:358
+[19:59:41] INFO     Skipping step 'Cut Rows'…                  sequential.py:358
+[19:59:41] INFO     Skipping step 'Tap/Decap Insertion'…       sequential.py:358
+[19:59:41] INFO     Skipping step 'Add PDN obstructions'…      sequential.py:358
+[19:59:41] INFO     Skipping step 'Generate PDN'…              sequential.py:358
+[19:59:41] INFO     Skipping step 'Remove PDN obstructions'…   sequential.py:358
+[19:59:41] INFO     Skipping step 'Add Obstructions'…          sequential.py:358
+[19:59:41] INFO     Skipping step 'Global Placement Skip IO'…  sequential.py:358
+[19:59:41] INFO     Skipping step 'I/O Placement'…             sequential.py:358
+[19:59:41] INFO     Skipping step 'Custom I/O Placement'…      sequential.py:358
+[19:59:41] INFO     Skipping step 'Apply DEF Template'…        sequential.py:358
+[19:59:41] INFO     Skipping step 'Global Placement'…          sequential.py:358
+[19:59:41] INFO     Skipping step 'Write Verilog Header'…      sequential.py:358
+[19:59:41] INFO     Skipping step 'Power Grid Violation        sequential.py:358
+                    Checker'…                                                   
+[19:59:41] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:358
+[19:59:41] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:358
+                    Placement)'…                                                
+[19:59:41] INFO     Skipping step 'Manual Global Placement'…   sequential.py:358
+[19:59:41] INFO     Skipping step 'Detailed Placement'…        sequential.py:358
+[19:59:41] INFO     Skipping step 'Clock Tree Synthesis'…      sequential.py:358
+[19:59:41] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:358
+[19:59:41] INFO     Skipping step 'Resizer Timing              sequential.py:358
+                    Optimizations (Post-Clock Tree                              
+                    Synthesis)'…                                                
+[19:59:41] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:358
+[19:59:41] INFO     Skipping step 'Global Routing'…            sequential.py:358
+[19:59:41] INFO     Skipping step 'Check Antennas'…            sequential.py:358
+[19:59:41] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:358
+                    Routing)'…                                                  
+[19:59:41] INFO     Skipping step 'Diodes on Ports'…           sequential.py:358
+[19:59:41] INFO     Gating variable for step                   sequential.py:350
+                    'Odb.HeuristicDiodeInsertion' set to                        
+                    'False'- the step will be skipped.                          
+[19:59:41] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:358
+[19:59:41] INFO     Skipping step 'Antenna Repair post-GRT'…   sequential.py:358
+[19:59:42] INFO     Gating variable for step                   sequential.py:350
+                    'OpenROAD.ResizerTimingPostGRT' set to                      
+                    'False'- the step will be skipped.                          
+[19:59:42] INFO     Skipping step 'Resizer Timing              sequential.py:358
+                    Optimizations (Post-Global Routing)'…                       
+[19:59:42] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:358
+[19:59:42] INFO     Skipping step 'Detailed Routing'…          sequential.py:358
+[19:59:42] INFO     Skipping step 'Antenna Repair post-DRT'…   sequential.py:358
+[19:59:42] INFO     Skipping step 'Remove Obstructions'…       sequential.py:358
+[19:59:42] INFO     Skipping step 'Check Antennas'…            sequential.py:358
+[19:59:42] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:358
+[19:59:42] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:358
+[19:59:42] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:358
+[19:59:42] INFO     Skipping step 'Report Wire Length'…        sequential.py:358
+[19:59:42] INFO     Skipping step 'Wire Length Threshold       sequential.py:358
+                    Checker'…                                                   
+[19:59:43] INFO     Skipping step 'Fill Insertion'…            sequential.py:358
+[19:59:43] INFO     Skipping step 'Generate Cell Frequency     sequential.py:358
+                    Tables'…                                                    
+[19:59:43] INFO     Skipping step 'Parasitics (RC)             sequential.py:358
+                    Extraction'…                                                
+[19:59:43] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:358
+[19:59:43] INFO     Skipping step 'IR Drop Report'…            sequential.py:358
+[19:59:43] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:358
+[19:59:43] INFO     Skipping step 'GDSII Stream Out            sequential.py:358
+                    (KLayout)'…                                                 
+[19:59:43] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:358
+[19:59:43] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:358
+[19:59:43] INFO     Skipping step 'Check Antenna Properties of sequential.py:358
+                    Pins in The Generated Design LEF view'…                     
+[19:59:43] INFO     Gating variable for step 'KLayout.XOR' set sequential.py:350
+                    to 'False'- the step will be skipped.                       
+[19:59:43] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:358
+[19:59:43] INFO     Gating variable for step 'Checker.XOR' set sequential.py:350
+                    to 'False'- the step will be skipped.                       
+[19:59:43] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:358
+[19:59:44] INFO     Skipping step 'DRC'…                       sequential.py:358
+[19:59:44] INFO     Gating variable for step 'KLayout.DRC' set sequential.py:350
+                    to 'False'- the step will be skipped.                       
+[19:59:44] INFO     Skipping step 'Design Rule Check           sequential.py:358
+                    (KLayout)'…                                                 
+[19:59:44] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:358
+[19:59:44] INFO     Gating variable for step                   sequential.py:350
+                    'Checker.KLayoutDRC' set to 'False'- the                    
+                    step will be skipped.                                       
+[19:59:44] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:358
+──────────────────────────── SPICE Model Extraction ────────────────────────────
+[19:59:44] VERBOSE  Running 'Magic.SpiceExtraction' at              step.py:1128
+                    'runs/parallel-lvs/01-magic-spiceextraction'…               
+[19:59:44] VERBOSE  Logging subprocess to                           step.py:1322
+                    'runs/parallel-lvs/01-magic-spiceextraction/mag             
+                    ic-spiceextraction.log'…                                    
+                                                                                
+Magic 8.3 revision 706 - Compiled on Tue Jan  1 00:00:00 UTC 1980.              
+Starting magic under Tcl interpreter                                            
+Using the terminal as the console.                                              
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime   
+issues [rlim_cur=16384]                                                         
+Using NULL graphics device.                                                     
+Processing system .magicrc file                                                 
+Switching to WIRING tool.                                                       
+Switching to NETLIST tool.                                                      
+Switching to PICK tool.                                                         
+Switching to BOX tool.                                                          
+Sourcing design .magicrc for technology ihp-sg13cmos5l ...                      
+2 Magic internal units = 1 Lambda                                               
+Input style sg13cmos5l(): scaleFactor=2, multiplier=2                           
+The following types are not handled by extraction and will be treated as        
+non-electrical types:                                                           
+    pblock pbase sealcont difffill sealvia1 sealvia2 sealvia3 sealvia4 seal     
+glass thruvia inductor                                                          
+Scaled tech values by 2 / 1 to match internal grid scaling                      
+Loading ihp-sg13cmos5l Device Generator Menu ...                                
+Loading                                                                         
+"/nix/store/v89gwygkmm1rrb8pn8s5nalpc3by2n3c-python3-3.14.10-env/lib/python3.14/
+site-packages/librelane/scripts/magic/wrapper.tcl" from command line.           
+> lef read                                                                      
+/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell
+/lef/sg13cmos5l_tech.lef                                                        
+Reading LEF data from file                                                      
+/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell
+/lef/sg13cmos5l_tech.lef.                                                       
+This action cannot be undone.                                                   
+LEF read, Line 82 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file;      
+ignoring.                                                                       
+LEF read, Line 83 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;    
+ignoring.                                                                       
+LEF read, Line 84 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file;  
+ignoring.                                                                       
+LEF read, Line 90 (Message): Unknown keyword "MINIMUMCUT" in LEF file; ignoring.
+LEF read, Line 94 (Message): Unknown keyword "ANTENNACUMAREARATIO" in LEF file; 
+ignoring.                                                                       
+LEF read, Line 95 (Message): Unknown keyword "ANTENNACUMDIFFAREARATIO" in LEF   
+file; ignoring.                                                                 
+LEF read, Line 124 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file;     
+ignoring.                                                                       
+LEF read, Line 125 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;   
+ignoring.                                                                       
+LEF read, Line 126 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; 
+ignoring.                                                                       
+LEF read, Line 132 (Message): Unknown keyword "MINIMUMCUT" in LEF file;         
+ignoring.                                                                       
+LEF read, Line 137 (Message): Unknown keyword "ANTENNACUMAREARATIO" in LEF file;
+ignoring.                                                                       
+LEF read, Line 138 (Message): Unknown keyword "ANTENNACUMDIFFAREARATIO" in LEF  
+file; ignoring.                                                                 
+LEF read, Line 165 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file;     
+ignoring.                                                                       
+LEF read, Line 166 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;   
+ignoring.                                                                       
+LEF read, Line 167 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; 
+ignoring.                                                                       
+LEF read, Line 173 (Message): Unknown keyword "MINIMUMCUT" in LEF file;         
+ignoring.                                                                       
+LEF read, Line 178 (Message): Unknown keyword "ANTENNACUMAREARATIO" in LEF file;
+ignoring.                                                                       
+LEF read, Line 179 (Message): Unknown keyword "ANTENNACUMDIFFAREARATIO" in LEF  
+file; ignoring.                                                                 
+LEF read, Line 207 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file;     
+ignoring.                                                                       
+LEF read, Line 208 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;   
+ignoring.                                                                       
+LEF read, Line 209 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; 
+ignoring.                                                                       
+LEF read, Line 215 (Message): Unknown keyword "MINIMUMCUT" in LEF file;         
+ignoring.                                                                       
+LEF read, Line 220 (Message): Unknown keyword "ANTENNACUMAREARATIO" in LEF file;
+ignoring.                                                                       
+LEF read, Line 221 (Message): Unknown keyword "ANTENNACUMDIFFAREARATIO" in LEF  
+file; ignoring.                                                                 
+LEF read, Line 247 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file;     
+ignoring.                                                                       
+LEF read, Line 248 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;   
+ignoring.                                                                       
+LEF read, Line 249 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; 
+ignoring.                                                                       
+LEF read, Line 254 (Message): Unknown keyword "ANTENNACUMAREARATIO" in LEF file;
+ignoring.                                                                       
+LEF read, Line 255 (Message): Unknown keyword "ANTENNACUMDIFFAREARATIO" in LEF  
+file; ignoring.                                                                 
+LEF read: Processed 901 lines.                                                  
+> lef read                                                                      
+/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell
+/lef/sg13cmos5l_stdcell.lef                                                     
+Reading LEF data from file                                                      
+/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell
+/lef/sg13cmos5l_stdcell.lef.                                                    
+This action cannot be undone.                                                   
+LEF read, Line 6473 (Message): Unknown keyword "ANTENNAMAXCUTCAR" in LEF file;  
+ignoring.                                                                       
+LEF read: Processed 7927 lines.                                                 
+> lef read                                                                      
+/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lef/
+sg13cmos5l_io.lef                                                               
+Reading LEF data from file                                                      
+/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lef/
+sg13cmos5l_io.lef.                                                              
+This action cannot be undone.                                                   
+LEF read: Processed 3056 lines.                                                 
+> def read                                                                      
+/workspace/scratch/1e765bfee7f3/buffered/release/runs/wokwi/55-odb-cellfrequency
+tables/tt_um_mohanapriyan_protocolforge.def -noblockage                         
+Reading DEF data from file                                                      
+/workspace/scratch/1e765bfee7f3/buffered/release/runs/wokwi/55-odb-cellfrequency
+tables/tt_um_mohanapriyan_protocolforge.def.                                    
+This action cannot be undone.                                                   
+  Processed 3 vias total.                                                       
+  Processed 1 non-default rules total.                                          
+  Processed 96214 subcell instances total.                                      
+  Processed 45 pins total.                                                      
+  Processed 2 special nets total.                                               
+  Processed 17311 nets total.                                                   
+DEF read: Processed 364495 lines.                                               
+> spice read                                                                    
+/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell
+/spice/sg13cmos5l_stdcell.spice                                                 
+Annotating port orders from                                                     
+/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell
+/spice/sg13cmos5l_stdcell.spice                                                 
+Annotating cell sg13cmos5l_a21o_1                                               
+Cell sg13cmos5l_a21o_1 port order was modified.                                 
+Annotating cell sg13cmos5l_a21o_2                                               
+Cell sg13cmos5l_a21o_2 port order was modified.                                 
+Annotating cell sg13cmos5l_a21oi_1                                              
+Cell sg13cmos5l_a21oi_1 port order was modified.                                
+Annotating cell sg13cmos5l_a21oi_2                                              
+Cell sg13cmos5l_a21oi_2 port order was modified.                                
+Annotating cell sg13cmos5l_a221oi_1                                             
+Cell sg13cmos5l_a221oi_1 port order was modified.                               
+Annotating cell sg13cmos5l_and2_1                                               
+Cell sg13cmos5l_and2_1 port order was modified.                                 
+Annotating cell sg13cmos5l_and2_2                                               
+Cell sg13cmos5l_and2_2 port order was modified.                                 
+Annotating cell sg13cmos5l_and3_1                                               
+Cell sg13cmos5l_and3_1 port order was modified.                                 
+Annotating cell sg13cmos5l_and3_2                                               
+Cell sg13cmos5l_and3_2 port order was modified.                                 
+Annotating cell sg13cmos5l_and4_1                                               
+Cell sg13cmos5l_and4_1 port order was modified.                                 
+Annotating cell sg13cmos5l_and4_2                                               
+Cell sg13cmos5l_and4_2 port order was modified.                                 
+Annotating cell sg13cmos5l_antennanp                                            
+Cell sg13cmos5l_antennanp port order was modified.                              
+Annotating cell sg13cmos5l_buf_1                                                
+Cell sg13cmos5l_buf_1 port order was modified.                                  
+Annotating cell sg13cmos5l_buf_16                                               
+Cell sg13cmos5l_buf_16 port order was modified.                                 
+Annotating cell sg13cmos5l_buf_2                                                
+Cell sg13cmos5l_buf_2 port order was modified.                                  
+Annotating cell sg13cmos5l_buf_4                                                
+Cell sg13cmos5l_buf_4 port order was modified.                                  
+Annotating cell sg13cmos5l_buf_8                                                
+Cell sg13cmos5l_buf_8 port order was modified.                                  
+Annotating cell sg13cmos5l_decap_4                                              
+Cell sg13cmos5l_decap_4 port order was modified.                                
+Annotating cell sg13cmos5l_decap_8                                              
+Cell sg13cmos5l_decap_8 port order was modified.                                
+Annotating cell sg13cmos5l_dfrbp_1                                              
+Cell sg13cmos5l_dfrbp_1 port order was modified.                                
+Annotating cell sg13cmos5l_dfrbp_2                                              
+Cell sg13cmos5l_dfrbp_2 port order was modified.                                
+Annotating cell sg13cmos5l_dlhq_1                                               
+Cell sg13cmos5l_dlhq_1 port order was modified.                                 
+Annotating cell sg13cmos5l_dlhr_1                                               
+Cell sg13cmos5l_dlhr_1 port order was modified.                                 
+Annotating cell sg13cmos5l_dlhrq_1                                              
+Cell sg13cmos5l_dlhrq_1 port order was modified.                                
+Annotating cell sg13cmos5l_dllr_1                                               
+Cell sg13cmos5l_dllr_1 port order was modified.                                 
+Annotating cell sg13cmos5l_dllrq_1                                              
+Cell sg13cmos5l_dllrq_1 port order was modified.                                
+Annotating cell sg13cmos5l_dlygate4sd1_1                                        
+Cell sg13cmos5l_dlygate4sd1_1 port order was modified.                          
+Annotating cell sg13cmos5l_dlygate4sd2_1                                        
+Cell sg13cmos5l_dlygate4sd2_1 port order was modified.                          
+Annotating cell sg13cmos5l_dlygate4sd3_1                                        
+Cell sg13cmos5l_dlygate4sd3_1 port order was modified.                          
+Annotating cell sg13cmos5l_ebufn_2                                              
+Cell sg13cmos5l_ebufn_2 port order was modified.                                
+Annotating cell sg13cmos5l_ebufn_4                                              
+Cell sg13cmos5l_ebufn_4 port order was modified.                                
+Annotating cell sg13cmos5l_ebufn_8                                              
+Cell sg13cmos5l_ebufn_8 port order was modified.                                
+Annotating cell sg13cmos5l_einvn_2                                              
+Cell sg13cmos5l_einvn_2 port order was modified.                                
+Annotating cell sg13cmos5l_einvn_4                                              
+Cell sg13cmos5l_einvn_4 port order was modified.                                
+Annotating cell sg13cmos5l_einvn_8                                              
+Cell sg13cmos5l_einvn_8 port order was modified.                                
+Annotating cell sg13cmos5l_inv_1                                                
+Cell sg13cmos5l_inv_1 port order was modified.                                  
+Annotating cell sg13cmos5l_inv_16                                               
+Cell sg13cmos5l_inv_16 port order was modified.                                 
+Annotating cell sg13cmos5l_inv_2                                                
+Cell sg13cmos5l_inv_2 port order was modified.                                  
+Annotating cell sg13cmos5l_inv_4                                                
+Cell sg13cmos5l_inv_4 port order was modified.                                  
+Annotating cell sg13cmos5l_inv_8                                                
+Cell sg13cmos5l_inv_8 port order was modified.                                  
+Annotating cell sg13cmos5l_lgcp_1                                               
+Cell sg13cmos5l_lgcp_1 port order was modified.                                 
+Annotating cell sg13cmos5l_mux2_1                                               
+Cell sg13cmos5l_mux2_1 port order was modified.                                 
+Annotating cell sg13cmos5l_mux2_2                                               
+Cell sg13cmos5l_mux2_2 port order was modified.                                 
+Annotating cell sg13cmos5l_mux4_1                                               
+Cell sg13cmos5l_mux4_1 port order was modified.                                 
+Annotating cell sg13cmos5l_nand2_1                                              
+Cell sg13cmos5l_nand2_1 port order was modified.                                
+Annotating cell sg13cmos5l_nand2_2                                              
+Cell sg13cmos5l_nand2_2 port order was modified.                                
+Annotating cell sg13cmos5l_nand2b_1                                             
+Cell sg13cmos5l_nand2b_1 port order was modified.                               
+Annotating cell sg13cmos5l_nand2b_2                                             
+Cell sg13cmos5l_nand2b_2 port order was modified.                               
+Annotating cell sg13cmos5l_nand3_1                                              
+Cell sg13cmos5l_nand3_1 port order was modified.                                
+Annotating cell sg13cmos5l_nand3b_1                                             
+Cell sg13cmos5l_nand3b_1 port order was modified.                               
+Annotating cell sg13cmos5l_nand4_1                                              
+Cell sg13cmos5l_nand4_1 port order was modified.                                
+Annotating cell sg13cmos5l_nor2_1                                               
+Cell sg13cmos5l_nor2_1 port order was modified.                                 
+Annotating cell sg13cmos5l_nor2_2                                               
+Cell sg13cmos5l_nor2_2 port order was modified.                                 
+Annotating cell sg13cmos5l_nor2b_1                                              
+Cell sg13cmos5l_nor2b_1 port order was modified.                                
+Annotating cell sg13cmos5l_nor2b_2                                              
+Cell sg13cmos5l_nor2b_2 port order was modified.                                
+Annotating cell sg13cmos5l_nor3_1                                               
+Cell sg13cmos5l_nor3_1 port order was modified.                                 
+Annotating cell sg13cmos5l_nor3_2                                               
+Cell sg13cmos5l_nor3_2 port order was modified.                                 
+Annotating cell sg13cmos5l_nor4_1                                               
+Cell sg13cmos5l_nor4_1 port order was modified.                                 
+Annotating cell sg13cmos5l_nor4_2                                               
+Cell sg13cmos5l_nor4_2 port order was modified.                                 
+Annotating cell sg13cmos5l_o21ai_1                                              
+Cell sg13cmos5l_o21ai_1 port order was modified.                                
+Annotating cell sg13cmos5l_or2_1                                                
+Cell sg13cmos5l_or2_1 port order was modified.                                  
+Annotating cell sg13cmos5l_or2_2                                                
+Cell sg13cmos5l_or2_2 port order was modified.                                  
+Annotating cell sg13cmos5l_or3_1                                                
+Cell sg13cmos5l_or3_1 port order was modified.                                  
+Annotating cell sg13cmos5l_or3_2                                                
+Cell sg13cmos5l_or3_2 port order was modified.                                  
+Annotating cell sg13cmos5l_or4_1                                                
+Cell sg13cmos5l_or4_1 port order was modified.                                  
+Annotating cell sg13cmos5l_or4_2                                                
+Cell sg13cmos5l_or4_2 port order was modified.                                  
+Annotating cell sg13cmos5l_sdfbbp_1                                             
+Cell sg13cmos5l_sdfbbp_1 port order was modified.                               
+Annotating cell sg13cmos5l_sighold                                              
+Cell sg13cmos5l_sighold port order was modified.                                
+Annotating cell sg13cmos5l_slgcp_1                                              
+Cell sg13cmos5l_slgcp_1 port order was modified.                                
+Annotating cell sg13cmos5l_tiehi                                                
+Cell sg13cmos5l_tiehi port order was modified.                                  
+Annotating cell sg13cmos5l_tielo                                                
+Cell sg13cmos5l_tielo port order was modified.                                  
+Annotating cell sg13cmos5l_xnor2_1                                              
+Cell sg13cmos5l_xnor2_1 port order was modified.                                
+Annotating cell sg13cmos5l_xor2_1                                               
+Cell sg13cmos5l_xor2_1 port order was modified.                                 
+Annotating cell sg13cmos5l_a22oi_1                                              
+Cell sg13cmos5l_a22oi_1 port order was modified.                                
+Annotating cell sg13cmos5l_sdfrbpq_1                                            
+Cell sg13cmos5l_sdfrbpq_1 port order was modified.                              
+Annotating cell sg13cmos5l_sdfrbpq_2                                            
+Cell sg13cmos5l_sdfrbpq_2 port order was modified.                              
+Annotating cell sg13cmos5l_sdfrbp_2                                             
+Cell sg13cmos5l_sdfrbp_2 port order was modified.                               
+Annotating cell sg13cmos5l_sdfrbp_1                                             
+Cell sg13cmos5l_sdfrbp_1 port order was modified.                               
+Annotating cell sg13cmos5l_dfrbpq_2                                             
+Cell sg13cmos5l_dfrbpq_2 port order was modified.                               
+Annotating cell sg13cmos5l_dfrbpq_1                                             
+Cell sg13cmos5l_dfrbpq_1 port order was modified.                               
+Annotating cell sg13cmos5l_fill_1                                               
+Cell sg13cmos5l_fill_1 port order was modified.                                 
+Annotating cell sg13cmos5l_fill_2                                               
+Cell sg13cmos5l_fill_2 port order was modified.                                 
+Annotating cell sg13cmos5l_fill_4                                               
+Cell sg13cmos5l_fill_4 port order was modified.                                 
+Annotating cell sg13cmos5l_fill_8                                               
+Cell sg13cmos5l_fill_8 port order was modified.                                 
+Warning:  Extract option "do unique" disabled because "extract unique" was run. 
+Processing tt_um_mohanapriyan_protocolforge                                     
+Extracting sg13cmos5l_decap_8 into sg13cmos5l_decap_8.ext:                      
+Extracting sg13cmos5l_fill_2 into sg13cmos5l_fill_2.ext:                        
+Extracting sg13cmos5l_fill_1 into sg13cmos5l_fill_1.ext:                        
+Extracting sg13cmos5l_dlygate4sd3_1 into sg13cmos5l_dlygate4sd3_1.ext:          
+Extracting sg13cmos5l_decap_4 into sg13cmos5l_decap_4.ext:                      
+Extracting sg13cmos5l_dfrbpq_1 into sg13cmos5l_dfrbpq_1.ext:                    
+Extracting sg13cmos5l_mux2_1 into sg13cmos5l_mux2_1.ext:                        
+Extracting sg13cmos5l_tiehi into sg13cmos5l_tiehi.ext:                          
+Extracting sg13cmos5l_mux4_1 into sg13cmos5l_mux4_1.ext:                        
+Extracting sg13cmos5l_buf_4 into sg13cmos5l_buf_4.ext:                          
+Extracting sg13cmos5l_buf_8 into sg13cmos5l_buf_8.ext:                          
+Extracting sg13cmos5l_buf_1 into sg13cmos5l_buf_1.ext:                          
+Extracting sg13cmos5l_buf_2 into sg13cmos5l_buf_2.ext:                          
+Extracting sg13cmos5l_buf_16 into sg13cmos5l_buf_16.ext:                        
+Extracting sg13cmos5l_a22oi_1 into sg13cmos5l_a22oi_1.ext:                      
+Extracting sg13cmos5l_a221oi_1 into sg13cmos5l_a221oi_1.ext:                    
+Extracting sg13cmos5l_inv_2 into sg13cmos5l_inv_2.ext:                          
+Extracting sg13cmos5l_nand2_1 into sg13cmos5l_nand2_1.ext:                      
+Extracting sg13cmos5l_inv_1 into sg13cmos5l_inv_1.ext:                          
+Extracting sg13cmos5l_a21oi_1 into sg13cmos5l_a21oi_1.ext:                      
+Extracting sg13cmos5l_nor4_1 into sg13cmos5l_nor4_1.ext:                        
+Extracting sg13cmos5l_nor2_1 into sg13cmos5l_nor2_1.ext:                        
+Extracting sg13cmos5l_a21o_1 into sg13cmos5l_a21o_1.ext:                        
+Extracting sg13cmos5l_or4_1 into sg13cmos5l_or4_1.ext:                          
+Extracting sg13cmos5l_o21ai_1 into sg13cmos5l_o21ai_1.ext:                      
+Extracting sg13cmos5l_and3_1 into sg13cmos5l_and3_1.ext:                        
+Extracting sg13cmos5l_nand2b_1 into sg13cmos5l_nand2b_1.ext:                    
+Extracting sg13cmos5l_or2_1 into sg13cmos5l_or2_1.ext:                          
+Extracting sg13cmos5l_nor4_2 into sg13cmos5l_nor4_2.ext:                        
+Extracting sg13cmos5l_nor2b_1 into sg13cmos5l_nor2b_1.ext:                      
+Extracting sg13cmos5l_nand3_1 into sg13cmos5l_nand3_1.ext:                      
+Extracting sg13cmos5l_and4_1 into sg13cmos5l_and4_1.ext:                        
+Extracting sg13cmos5l_and2_1 into sg13cmos5l_and2_1.ext:                        
+Extracting sg13cmos5l_nand4_1 into sg13cmos5l_nand4_1.ext:                      
+Extracting sg13cmos5l_nor3_1 into sg13cmos5l_nor3_1.ext:                        
+Extracting sg13cmos5l_and3_2 into sg13cmos5l_and3_2.ext:                        
+Extracting sg13cmos5l_or3_1 into sg13cmos5l_or3_1.ext:                          
+Extracting sg13cmos5l_or3_2 into sg13cmos5l_or3_2.ext:                          
+Extracting sg13cmos5l_nand2_2 into sg13cmos5l_nand2_2.ext:                      
+Extracting sg13cmos5l_nand3b_1 into sg13cmos5l_nand3b_1.ext:                    
+Extracting sg13cmos5l_antennanp into sg13cmos5l_antennanp.ext:                  
+Extracting sg13cmos5l_xor2_1 into sg13cmos5l_xor2_1.ext:                        
+Extracting sg13cmos5l_xnor2_1 into sg13cmos5l_xnor2_1.ext:                      
+Extracting sg13cmos5l_a21oi_2 into sg13cmos5l_a21oi_2.ext:                      
+Extracting sg13cmos5l_nor3_2 into sg13cmos5l_nor3_2.ext:                        
+Extracting sg13cmos5l_nor2_2 into sg13cmos5l_nor2_2.ext:                        
+Extracting sg13cmos5l_a21o_2 into sg13cmos5l_a21o_2.ext:                        
+Extracting sg13cmos5l_tielo into sg13cmos5l_tielo.ext:                          
+Extracting tt_um_mohanapriyan_protocolforge into                                
+tt_um_mohanapriyan_protocolforge.ext:                                           
+exttospice finished.                                                            
+──────────────── Spice Extraction-based Illegal Overlap Checker ────────────────
+[20:00:52] VERBOSE  Running 'Checker.IllegalOverlap' at             step.py:1128
+                    'runs/parallel-lvs/02-checker-illegaloverlap'…              
+[20:00:52] INFO     Check for Magic Illegal Overlap errors clear. checker.py:130
+────────────────────────────────── Netgen LVS ──────────────────────────────────
+[20:00:53] VERBOSE  Running 'Netgen.LVS' at                         step.py:1128
+                    'runs/parallel-lvs/03-netgen-lvs'…                          
+[20:00:53] VERBOSE  Logging subprocess to                           step.py:1322
+                    'runs/parallel-lvs/03-netgen-lvs/netgen-lvs.log             
+                    '…                                                          
+Netgen 1.5.336 compiled on Tue Dec  8 15:36:09 UTC 2026                         
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'    
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'    
+Warning:  A case-insensitive file has been read and so the      verilog file    
+must be treated case-insensitive to match.                                      
+Reading SPICE netlist file                                                      
+'/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcel
+l/spice/sg13cmos5l_stdcell.spice'...                                            
+Call to undefined subcircuit sg13_lv_nmos                                       
+Creating placeholder cell definition.                                           
+Call to undefined subcircuit sg13_lv_pmos                                       
+Creating placeholder cell definition.                                           
+Call to undefined subcircuit dantenna                                           
+Creating placeholder cell definition.                                           
+Call to undefined subcircuit dpantenna                                          
+Creating placeholder cell definition.                                           
+Reading SPICE netlist file                                                      
+'/workspace/scratch/1e765bfee7f3/pdk27/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/spi
+ce/sg13cmos5l_io.spice'...                                                      
+Call to undefined subcircuit ptap1                                              
+Creating placeholder cell definition.                                           
+Call to undefined subcircuit sg13_hv_nmos                                       
+Creating placeholder cell definition.                                           
+Call to undefined subcircuit rppd                                               
+Creating placeholder cell definition.                                           
+Call to undefined subcircuit sg13_hv_pmos                                       
+Creating placeholder cell definition.                                           
+Reading Verilog netlist file                                                    
+'/workspace/scratch/1e765bfee7f3/buffered/release/runs/wokwi/54-openroad-fillins
+ertion/tt_um_mohanapriyan_protocolforge.pnl.v'...                               
+Warning:  A case-insensitive file has been read and so the      verilog file    
+must be treated case-insensitive to match.                                      
+Note:  Implicit pin X in instance clkload0 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload1 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload10 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload11 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload12 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload13 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload14 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload15 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload16 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload17 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload18 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload19 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload2 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload20 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload21 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload22 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload23 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload24 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin Y in instance clkload25 of sg13cmos5l_inv_2 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin Y in instance clkload26 of sg13cmos5l_inv_1 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload27 of sg13cmos5l_buf_8 in cell         
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload3 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload4 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload5 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload6 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload7 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload8 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Note:  Implicit pin X in instance clkload9 of sg13cmos5l_buf_8 in cell          
+tt_um_mohanapriyan_protocolforge                                                
+Treating empty subcircuits as black-box cells                                   
+Generating JSON file result                                                     
+                                                                                
+Reading setup file                                                              
+/nix/store/v89gwygkmm1rrb8pn8s5nalpc3by2n3c-python3-3.14.10-env/lib/python3.14/s
+ite-packages/librelane/scripts/netgen/setup.tcl                                 
+                                                                                
+Model ptap1 pin 1 == 2                                                          
+No property w found for device ptap1                                            
+No property l found for device ptap1                                            
+No property l found for device ptap1                                            
+No property w found for device ptap1                                            
+No property l found for device ptap1                                            
+No property w found for device ptap1                                            
+No property b found for device ptap1                                            
+Model rppd pin 1 == 2                                                           
+No property b found for device rppd                                             
+Model sg13_hv_nmos pin 1 == 3                                                   
+No property trise found for device sg13_hv_nmos                                 
+No property z1 found for device sg13_hv_nmos                                    
+No property z2 found for device sg13_hv_nmos                                    
+No property wmin found for device sg13_hv_nmos                                  
+No property rfmode found for device sg13_hv_nmos                                
+No property pre_layout found for device sg13_hv_nmos                            
+Model sg13_hv_pmos pin 1 == 3                                                   
+No property trise found for device sg13_hv_pmos                                 
+No property z1 found for device sg13_hv_pmos                                    
+No property z2 found for device sg13_hv_pmos                                    
+No property wmin found for device sg13_hv_pmos                                  
+No property rfmode found for device sg13_hv_pmos                                
+No property pre_layout found for device sg13_hv_pmos                            
+Model sg13_lv_nmos pin 1 == 3                                                   
+No property trise found for device sg13_lv_nmos                                 
+No property z1 found for device sg13_lv_nmos                                    
+No property z2 found for device sg13_lv_nmos                                    
+No property wmin found for device sg13_lv_nmos                                  
+No property rfmode found for device sg13_lv_nmos                                
+No property pre_layout found for device sg13_lv_nmos                            
+Model sg13_lv_pmos pin 1 == 3                                                   
+No property trise found for device sg13_lv_pmos                                 
+No property z1 found for device sg13_lv_pmos                                    
+No property z2 found for device sg13_lv_pmos                                    
+No property wmin found for device sg13_lv_pmos                                  
+No property rfmode found for device sg13_lv_pmos                                
+No property pre_layout found for device sg13_lv_pmos                            
+No property DEV_A found for device dantenna                                     
+No property DEV_P found for device dantenna                                     
+No property DEV_C found for device dantenna                                     
+No property DEV_A found for device dpantenna                                    
+No property DEV_P found for device dpantenna                                    
+No property DEV_C found for device dpantenna                                    
+Comparison output logged to file                                                
+/workspace/scratch/1e765bfee7f3/buffered/release/runs/parallel-lvs/03-netgen-lvs
+/reports/lvs.netgen.rpt                                                         
+Logging to file                                                                 
+"/workspace/scratch/1e765bfee7f3/buffered/release/runs/parallel-lvs/03-netgen-lv
+s/reports/lvs.netgen.rpt" enabled                                               
+Circuit sg13cmos5l_decap_8 contains no devices.                                 
+                                                                                
+Contents of circuit 1:  Circuit: 'sg13cmos5l_fill_1'                            
+Circuit sg13cmos5l_fill_1 contains 0 device instances.                          
+Circuit contains 0 nets, and 2 disconnected pins.                               
+Contents of circuit 2:  Circuit: 'sg13cmos5l_fill_1'                            
+Circuit sg13cmos5l_fill_1 contains 0 device instances.                          
+Circuit contains 0 nets, and 2 disconnected pins.                               
+                                                                                
+Circuit sg13cmos5l_fill_1 contains no devices.                                  
+Circuit sg13cmos5l_mux4_1 contains no devices.                                  
+                                                                                
+Contents of circuit 1:  Circuit: 'sg13cmos5l_fill_2'                            
+Circuit sg13cmos5l_fill_2 contains 0 device instances.                          
+Circuit contains 0 nets, and 2 disconnected pins.                               
+Contents of circuit 2:  Circuit: 'sg13cmos5l_fill_2'                            
+Circuit sg13cmos5l_fill_2 contains 0 device instances.                          
+Circuit contains 0 nets, and 2 disconnected pins.                               
+                                                                                
+Circuit sg13cmos5l_fill_2 contains no devices.                                  
+Circuit sg13cmos5l_mux2_1 contains no devices.                                  
+Circuit sg13cmos5l_tiehi contains no devices.                                   
+Circuit sg13cmos5l_dlygate4sd3_1 contains no devices.                           
+Circuit sg13cmos5l_decap_4 contains no devices.                                 
+Circuit sg13cmos5l_buf_1 contains no devices.                                   
+Circuit sg13cmos5l_buf_2 contains no devices.                                   
+Circuit sg13cmos5l_nand3_1 contains no devices.                                 
+Circuit sg13cmos5l_nor3_1 contains no devices.                                  
+Circuit sg13cmos5l_nor2_1 contains no devices.                                  
+Circuit sg13cmos5l_o21ai_1 contains no devices.                                 
+Circuit sg13cmos5l_and2_1 contains no devices.                                  
+Circuit sg13cmos5l_dfrbpq_1 contains no devices.                                
+Circuit sg13cmos5l_a21oi_1 contains no devices.                                 
+Circuit sg13cmos5l_nand4_1 contains no devices.                                 
+Circuit sg13cmos5l_nor2b_1 contains no devices.                                 
+Circuit sg13cmos5l_a221oi_1 contains no devices.                                
+Circuit sg13cmos5l_buf_4 contains no devices.                                   
+Circuit sg13cmos5l_a22oi_1 contains no devices.                                 
+Circuit sg13cmos5l_buf_8 contains no devices.                                   
+Circuit sg13cmos5l_buf_16 contains no devices.                                  
+Circuit sg13cmos5l_nand2_1 contains no devices.                                 
+Circuit sg13cmos5l_a21oi_2 contains no devices.                                 
+Circuit sg13cmos5l_a21o_1 contains no devices.                                  
+Circuit sg13cmos5l_or3_1 contains no devices.                                   
+Circuit sg13cmos5l_nor4_1 contains no devices.                                  
+Circuit sg13cmos5l_nor4_2 contains no devices.                                  
+Circuit sg13cmos5l_nor3_2 contains no devices.                                  
+Circuit sg13cmos5l_or4_1 contains no devices.                                   
+Circuit sg13cmos5l_inv_1 contains no devices.                                   
+Circuit sg13cmos5l_xor2_1 contains no devices.                                  
+Circuit sg13cmos5l_and4_1 contains no devices.                                  
+Circuit sg13cmos5l_xnor2_1 contains no devices.                                 
+Circuit sg13cmos5l_or2_1 contains no devices.                                   
+Circuit sg13cmos5l_and3_1 contains no devices.                                  
+Circuit sg13cmos5l_nand2b_1 contains no devices.                                
+Circuit sg13cmos5l_nand3b_1 contains no devices.                                
+Circuit sg13cmos5l_nand2_2 contains no devices.                                 
+Circuit sg13cmos5l_a21o_2 contains no devices.                                  
+Circuit sg13cmos5l_inv_2 contains no devices.                                   
+Circuit sg13cmos5l_and3_2 contains no devices.                                  
+Circuit sg13cmos5l_tielo contains no devices.                                   
+Circuit sg13cmos5l_nor2_2 contains no devices.                                  
+Circuit sg13cmos5l_or3_2 contains no devices.                                   
+Circuit sg13cmos5l_antennanp contains no devices.                               
+                                                                                
+Contents of circuit 1:  Circuit: 'tt_um_mohanapriyan_protocolforge'             
+Circuit tt_um_mohanapriyan_protocolforge contains 96214 device instances.       
+  Class: sg13cmos5l_a21oi_1    instances: 288                                   
+  Class: sg13cmos5l_decap_8    instances: 67434                                 
+  Class: sg13cmos5l_a21o_1     instances:  36                                   
+  Class: sg13cmos5l_and3_2     instances:   2                                   
+  Class: sg13cmos5l_xor2_1     instances:   9                                   
+  Class: sg13cmos5l_a21oi_2    instances:   3                                   
+  Class: sg13cmos5l_nor2_1     instances: 391                                   
+  Class: sg13cmos5l_mux2_1     instances: 2184                                  
+  Class: sg13cmos5l_buf_1      instances: 2314                                  
+  Class: sg13cmos5l_dfrbpq_1   instances: 2354                                  
+  Class: sg13cmos5l_and2_1     instances: 125                                   
+  Class: sg13cmos5l_or2_1      instances:  23                                   
+  Class: sg13cmos5l_nand2_2    instances:   1                                   
+  Class: sg13cmos5l_buf_4      instances: 284                                   
+  Class: sg13cmos5l_tielo      instances:   2                                   
+  Class: sg13cmos5l_a21o_2     instances:   1                                   
+  Class: sg13cmos5l_nor2b_1    instances: 139                                   
+  Class: sg13cmos5l_and3_1     instances:  11                                   
+  Class: sg13cmos5l_buf_16     instances:  83                                   
+  Class: sg13cmos5l_fill_2     instances: 4048                                  
+  Class: sg13cmos5l_a22oi_1    instances: 211                                   
+  Class: sg13cmos5l_inv_2      instances:   4                                   
+  Class: sg13cmos5l_antennanp  instances:   3                                   
+  Class: sg13cmos5l_and4_1     instances:  20                                   
+  Class: sg13cmos5l_nand2_1    instances: 275                                   
+  Class: sg13cmos5l_xnor2_1    instances:  19                                   
+  Class: sg13cmos5l_nor2_2     instances:   1                                   
+  Class: sg13cmos5l_or3_1      instances:  17                                   
+  Class: sg13cmos5l_or4_1      instances:  26                                   
+  Class: sg13cmos5l_decap_4    instances: 2891                                  
+  Class: sg13cmos5l_buf_2      instances: 1928                                  
+  Class: sg13cmos5l_fill_1     instances: 4518                                  
+  Class: sg13cmos5l_inv_1      instances:  77                                   
+  Class: sg13cmos5l_o21ai_1    instances: 196                                   
+  Class: sg13cmos5l_dlygate4sd3_1 instances: 2505                               
+  Class: sg13cmos5l_nand3_1    instances:  86                                   
+  Class: sg13cmos5l_or3_2      instances:   1                                   
+  Class: sg13cmos5l_nand3b_1   instances:  29                                   
+  Class: sg13cmos5l_nor4_2     instances:  12                                   
+  Class: sg13cmos5l_nor3_1     instances: 122                                   
+  Class: sg13cmos5l_nand2b_1   instances:  38                                   
+  Class: sg13cmos5l_mux4_1     instances: 569                                   
+  Class: sg13cmos5l_nand4_1    instances:  89                                   
+  Class: sg13cmos5l_buf_8      instances: 398                                   
+  Class: sg13cmos5l_tiehi      instances: 2354                                  
+  Class: sg13cmos5l_a221oi_1   instances:  53                                   
+  Class: sg13cmos5l_nor4_1     instances:  37                                   
+  Class: sg13cmos5l_nor3_2     instances:   3                                   
+Circuit contains 17336 nets, and 5 disconnected pins.                           
+Contents of circuit 2:  Circuit: 'tt_um_mohanapriyan_protocolforge'             
+Circuit tt_um_mohanapriyan_protocolforge contains 96214 device instances.       
+  Class: sg13cmos5l_a21oi_1    instances: 288                                   
+  Class: sg13cmos5l_decap_8    instances: 67434                                 
+  Class: sg13cmos5l_a21o_1     instances:  36                                   
+  Class: sg13cmos5l_and3_2     instances:   2                                   
+  Class: sg13cmos5l_xor2_1     instances:   9                                   
+  Class: sg13cmos5l_a21oi_2    instances:   3                                   
+  Class: sg13cmos5l_nor2_1     instances: 391                                   
+  Class: sg13cmos5l_mux2_1     instances: 2184                                  
+  Class: sg13cmos5l_buf_1      instances: 2314                                  
+  Class: sg13cmos5l_dfrbpq_1   instances: 2354                                  
+  Class: sg13cmos5l_and2_1     instances: 125                                   
+  Class: sg13cmos5l_or2_1      instances:  23                                   
+  Class: sg13cmos5l_nand2_2    instances:   1                                   
+  Class: sg13cmos5l_buf_4      instances: 284                                   
+  Class: sg13cmos5l_tielo      instances:   2                                   
+  Class: sg13cmos5l_a21o_2     instances:   1                                   
+  Class: sg13cmos5l_nor2b_1    instances: 139                                   
+  Class: sg13cmos5l_and3_1     instances:  11                                   
+  Class: sg13cmos5l_buf_16     instances:  83                                   
+  Class: sg13cmos5l_fill_2     instances: 4048                                  
+  Class: sg13cmos5l_a22oi_1    instances: 211                                   
+  Class: sg13cmos5l_inv_2      instances:   4                                   
+  Class: sg13cmos5l_antennanp  instances:   3                                   
+  Class: sg13cmos5l_and4_1     instances:  20                                   
+  Class: sg13cmos5l_nand2_1    instances: 275                                   
+  Class: sg13cmos5l_xnor2_1    instances:  19                                   
+  Class: sg13cmos5l_nor2_2     instances:   1                                   
+  Class: sg13cmos5l_or3_1      instances:  17                                   
+  Class: sg13cmos5l_or4_1      instances:  26                                   
+  Class: sg13cmos5l_decap_4    instances: 2891                                  
+  Class: sg13cmos5l_buf_2      instances: 1928                                  
+  Class: sg13cmos5l_fill_1     instances: 4518                                  
+  Class: sg13cmos5l_inv_1      instances:  77                                   
+  Class: sg13cmos5l_o21ai_1    instances: 196                                   
+  Class: sg13cmos5l_dlygate4sd3_1 instances: 2505                               
+  Class: sg13cmos5l_nand3_1    instances:  86                                   
+  Class: sg13cmos5l_or3_2      instances:   1                                   
+  Class: sg13cmos5l_nand3b_1   instances:  29                                   
+  Class: sg13cmos5l_nor4_2     instances:  12                                   
+  Class: sg13cmos5l_nor3_1     instances: 122                                   
+  Class: sg13cmos5l_nand2b_1   instances:  38                                   
+  Class: sg13cmos5l_mux4_1     instances: 569                                   
+  Class: sg13cmos5l_nand4_1    instances:  89                                   
+  Class: sg13cmos5l_buf_8      instances: 398                                   
+  Class: sg13cmos5l_tiehi      instances: 2354                                  
+  Class: sg13cmos5l_a221oi_1   instances:  53                                   
+  Class: sg13cmos5l_nor4_1     instances:  37                                   
+  Class: sg13cmos5l_nor3_2     instances:   3                                   
+Circuit contains 17336 nets, and 5 disconnected pins.                           
+                                                                                
+Circuit was modified by parallel/series device merging.                         
+New circuit summary:                                                            
+                                                                                
+Contents of circuit 1:  Circuit: 'tt_um_mohanapriyan_protocolforge'             
+Circuit tt_um_mohanapriyan_protocolforge contains 17327 device instances.       
+  Class: sg13cmos5l_a21oi_1    instances: 288                                   
+  Class: sg13cmos5l_decap_8    instances:   1                                   
+  Class: sg13cmos5l_a21o_1     instances:  36                                   
+  Class: sg13cmos5l_and3_2     instances:   2                                   
+  Class: sg13cmos5l_xor2_1     instances:   9                                   
+  Class: sg13cmos5l_a21oi_2    instances:   3                                   
+  Class: sg13cmos5l_nor2_1     instances: 391                                   
+  Class: sg13cmos5l_mux2_1     instances: 2184                                  
+  Class: sg13cmos5l_buf_1      instances: 2314                                  
+  Class: sg13cmos5l_dfrbpq_1   instances: 2354                                  
+  Class: sg13cmos5l_and2_1     instances: 125                                   
+  Class: sg13cmos5l_or2_1      instances:  23                                   
+  Class: sg13cmos5l_nand2_2    instances:   1                                   
+  Class: sg13cmos5l_buf_4      instances: 284                                   
+  Class: sg13cmos5l_tielo      instances:   2                                   
+  Class: sg13cmos5l_a21o_2     instances:   1                                   
+  Class: sg13cmos5l_nor2b_1    instances: 139                                   
+  Class: sg13cmos5l_and3_1     instances:  11                                   
+  Class: sg13cmos5l_buf_16     instances:  83                                   
+  Class: sg13cmos5l_fill_2     instances:   1                                   
+  Class: sg13cmos5l_a22oi_1    instances: 211                                   
+  Class: sg13cmos5l_inv_2      instances:   4                                   
+  Class: sg13cmos5l_antennanp  instances:   3                                   
+  Class: sg13cmos5l_and4_1     instances:  20                                   
+  Class: sg13cmos5l_nand2_1    instances: 275                                   
+  Class: sg13cmos5l_xnor2_1    instances:  19                                   
+  Class: sg13cmos5l_nor2_2     instances:   1                                   
+  Class: sg13cmos5l_or3_1      instances:  17                                   
+  Class: sg13cmos5l_or4_1      instances:  26                                   
+  Class: sg13cmos5l_decap_4    instances:   1                                   
+  Class: sg13cmos5l_buf_2      instances: 1928                                  
+  Class: sg13cmos5l_fill_1     instances:   1                                   
+  Class: sg13cmos5l_inv_1      instances:  77                                   
+  Class: sg13cmos5l_o21ai_1    instances: 196                                   
+  Class: sg13cmos5l_dlygate4sd3_1 instances: 2505                               
+  Class: sg13cmos5l_nand3_1    instances:  86                                   
+  Class: sg13cmos5l_or3_2      instances:   1                                   
+  Class: sg13cmos5l_nand3b_1   instances:  29                                   
+  Class: sg13cmos5l_nor4_2     instances:  12                                   
+  Class: sg13cmos5l_nor3_1     instances: 122                                   
+  Class: sg13cmos5l_nand2b_1   instances:  38                                   
+  Class: sg13cmos5l_mux4_1     instances: 569                                   
+  Class: sg13cmos5l_nand4_1    instances:  89                                   
+  Class: sg13cmos5l_buf_8      instances: 398                                   
+  Class: sg13cmos5l_tiehi      instances: 2354                                  
+  Class: sg13cmos5l_a221oi_1   instances:  53                                   
+  Class: sg13cmos5l_nor4_1     instances:  37                                   
+  Class: sg13cmos5l_nor3_2     instances:   3                                   
+Circuit contains 17336 nets, and 5 disconnected pins.                           
+Contents of circuit 2:  Circuit: 'tt_um_mohanapriyan_protocolforge'             
+Circuit tt_um_mohanapriyan_protocolforge contains 17327 device instances.       
+  Class: sg13cmos5l_a21oi_1    instances: 288                                   
+  Class: sg13cmos5l_decap_8    instances:   1                                   
+  Class: sg13cmos5l_a21o_1     instances:  36                                   
+  Class: sg13cmos5l_and3_2     instances:   2                                   
+  Class: sg13cmos5l_xor2_1     instances:   9                                   
+  Class: sg13cmos5l_a21oi_2    instances:   3                                   
+  Class: sg13cmos5l_nor2_1     instances: 391                                   
+  Class: sg13cmos5l_mux2_1     instances: 2184                                  
+  Class: sg13cmos5l_buf_1      instances: 2314                                  
+  Class: sg13cmos5l_dfrbpq_1   instances: 2354                                  
+  Class: sg13cmos5l_and2_1     instances: 125                                   
+  Class: sg13cmos5l_or2_1      instances:  23                                   
+  Class: sg13cmos5l_nand2_2    instances:   1                                   
+  Class: sg13cmos5l_buf_4      instances: 284                                   
+  Class: sg13cmos5l_tielo      instances:   2                                   
+  Class: sg13cmos5l_a21o_2     instances:   1                                   
+  Class: sg13cmos5l_nor2b_1    instances: 139                                   
+  Class: sg13cmos5l_and3_1     instances:  11                                   
+  Class: sg13cmos5l_buf_16     instances:  83                                   
+  Class: sg13cmos5l_fill_2     instances:   1                                   
+  Class: sg13cmos5l_a22oi_1    instances: 211                                   
+  Class: sg13cmos5l_inv_2      instances:   4                                   
+  Class: sg13cmos5l_antennanp  instances:   3                                   
+  Class: sg13cmos5l_and4_1     instances:  20                                   
+  Class: sg13cmos5l_nand2_1    instances: 275                                   
+  Class: sg13cmos5l_xnor2_1    instances:  19                                   
+  Class: sg13cmos5l_nor2_2     instances:   1                                   
+  Class: sg13cmos5l_or3_1      instances:  17                                   
+  Class: sg13cmos5l_or4_1      instances:  26                                   
+  Class: sg13cmos5l_decap_4    instances:   1                                   
+  Class: sg13cmos5l_buf_2      instances: 1928                                  
+  Class: sg13cmos5l_fill_1     instances:   1                                   
+  Class: sg13cmos5l_inv_1      instances:  77                                   
+  Class: sg13cmos5l_o21ai_1    instances: 196                                   
+  Class: sg13cmos5l_dlygate4sd3_1 instances: 2505                               
+  Class: sg13cmos5l_nand3_1    instances:  86                                   
+  Class: sg13cmos5l_or3_2      instances:   1                                   
+  Class: sg13cmos5l_nand3b_1   instances:  29                                   
+  Class: sg13cmos5l_nor4_2     instances:  12                                   
+  Class: sg13cmos5l_nor3_1     instances: 122                                   
+  Class: sg13cmos5l_nand2b_1   instances:  38                                   
+  Class: sg13cmos5l_mux4_1     instances: 569                                   
+  Class: sg13cmos5l_nand4_1    instances:  89                                   
+  Class: sg13cmos5l_buf_8      instances: 398                                   
+  Class: sg13cmos5l_tiehi      instances: 2354                                  
+  Class: sg13cmos5l_a221oi_1   instances:  53                                   
+  Class: sg13cmos5l_nor4_1     instances:  37                                   
+  Class: sg13cmos5l_nor3_2     instances:   3                                   
+Circuit contains 17336 nets, and 5 disconnected pins.                           
+                                                                                
+Circuit 1 contains 17327 devices, Circuit 2 contains 17327 devices.             
+Circuit 1 contains 17336 nets,    Circuit 2 contains 17336 nets.                
+                                                                                
+                                                                                
+The following subcircuits were treated as black boxes,                          
+and their contents were not compared:                                           
+  Circuit (1): sg13cmos5l_decap_8 sg13cmos5l_mux4_1 sg13cmos5l_mux2_1           
+sg13cmos5l_tiehi sg13cmos5l_dlygate4sd3_1 sg13cmos5l_decap_4 sg13cmos5l_buf_1   
+sg13cmos5l_buf_2 sg13cmos5l_nand3_1 sg13cmos5l_nor3_1 sg13cmos5l_nor2_1         
+sg13cmos5l_o21ai_1 sg13cmos5l_and2_1 sg13cmos5l_dfrbpq_1 sg13cmos5l_a21oi_1     
+sg13cmos5l_nand4_1 sg13cmos5l_nor2b_1 sg13cmos5l_a221oi_1 sg13cmos5l_buf_4      
+sg13cmos5l_a22oi_1 sg13cmos5l_buf_8 sg13cmos5l_buf_16 sg13cmos5l_nand2_1        
+sg13cmos5l_a21oi_2 sg13cmos5l_a21o_1 sg13cmos5l_or3_1 sg13cmos5l_nor4_1         
+sg13cmos5l_nor4_2 sg13cmos5l_nor3_2 sg13cmos5l_or4_1 sg13cmos5l_inv_1           
+sg13cmos5l_xor2_1 sg13cmos5l_and4_1 sg13cmos5l_xnor2_1 sg13cmos5l_or2_1         
+sg13cmos5l_and3_1 sg13cmos5l_nand2b_1 sg13cmos5l_nand3b_1 sg13cmos5l_nand2_2    
+sg13cmos5l_a21o_2 sg13cmos5l_inv_2 sg13cmos5l_and3_2 sg13cmos5l_tielo           
+sg13cmos5l_nor2_2 sg13cmos5l_or3_2 sg13cmos5l_antennanp                         
+                                                                                
+                                                                                
+Final result:                                                                   
+Circuits match uniquely.                                                        
+.                                                                               
+Logging to file                                                                 
+"/workspace/scratch/1e765bfee7f3/buffered/release/runs/parallel-lvs/03-netgen-lv
+s/reports/lvs.netgen.rpt" disabled                                              
+LVS Done.                                                                       
+────────────────────── Layout vs. Schematic Error Checker ──────────────────────
+[20:01:04] VERBOSE  Running 'Checker.LVS' at                        step.py:1128
+                    'runs/parallel-lvs/04-checker-lvs'…                         
+[20:01:04] INFO     Check for LVS errors clear.                   checker.py:130
+[20:01:04] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:350
+                    to 'False'- the step will be skipped.                       
+[20:01:04] INFO     Skipping step 'Equivalence Check'…         sequential.py:358
+[20:01:04] INFO     Skipping step 'Setup Timing Violations     sequential.py:358
+                    Checker'…                                                   
+[20:01:04] INFO     Skipping step 'Hold Timing Violations      sequential.py:358
+                    Checker'…                                                   
+[20:01:05] INFO     Skipping step 'Max Slew Violations         sequential.py:358
+                    Checker'…                                                   
+[20:01:05] INFO     Skipping step 'Max Cap Violations          sequential.py:358
+                    Checker'…                                                   
+[20:01:05] INFO     Skipping step 'Report Manufacturability'…  sequential.py:358
+[20:01:05] INFO     Saving views to                                 state.py:208
+                    '/workspace/scratch/1e765bfee7f3/buffered/relea             
+                    se/runs/parallel-lvs/final'…                                
+[20:01:05] INFO     Flow complete.                             sequential.py:401

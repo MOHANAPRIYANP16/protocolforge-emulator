@@ -1,0 +1,14 @@
+LibreLane v3.1.0
+
+Copyright ©2025-2026 LibreLane Contributors
+
+Adapted from OpenLane 2.0
+Copyright ©2020-2025 Efabless Corporation
+
+Available under the Apache License, version 2. Included with the source code,
+but you can also get a copy at https://www.apache.org/licenses/LICENSE-2.0
+
+Included tools and utilities may be distributed under stricter licenses.
+Yosys 0.72 (git sha1 fef57373cb4dd79fa27f5f4d1e8e0fcbf8502026, Release, Clang /nix/store/jk1gs3v3ykcn4k7kdwrl5i20gpf6g7nj-clang-wrapper-21.1.8/bin/clang++ 21.1.8)
+lln-26.4.post5 
+KLayout 0.30.14

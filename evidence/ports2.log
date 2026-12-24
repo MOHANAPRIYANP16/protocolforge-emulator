@@ -1,0 +1,38 @@
+rm -f results.xml
+cd .. && python3 -B verify.py --ports
+programs/i2cread.asm 51
+programs/i2cwrite.asm 51
+programs/rx115200.asm 11
+programs/rx9600.asm 11
+programs/spi100000.asm 15
+programs/spi1000000.asm 15
+programs/tx115200.asm 12
+programs/tx9600.asm 12
+/workspace/scratch/1e765bfee7f3/deps/usr/bin/iverilog -o sim_build/rtl/sim.vvp -s tb -g2012 -I/workspace/scratch/1e765bfee7f3/release/test/../src -DPF_PORTS -I/workspace/scratch/1e765bfee7f3/release/test -f sim_build/rtl/cmds.f  /workspace/scratch/1e765bfee7f3/release/test/../src/gpio_bank.v /workspace/scratch/1e765bfee7f3/release/test/../src/host_spi.v /workspace/scratch/1e765bfee7f3/release/test/../src/program_ram.v /workspace/scratch/1e765bfee7f3/release/test/../src/protocol_engine.v /workspace/scratch/1e765bfee7f3/release/test/../src/register_file.v /workspace/scratch/1e765bfee7f3/release/test/../src/tt_um_mohanapriyan_protocolforge.v /workspace/scratch/1e765bfee7f3/release/test/tb.sv
+rm -f results.xml
+COCOTB_TEST_MODULES=port_test COCOTB_TESTCASE=  COCOTB_TOPLEVEL=tb TOPLEVEL_LANG=verilog       \
+	 /workspace/scratch/1e765bfee7f3/deps/usr/bin/vvp -m /workspace/scratch/1e765bfee7f3/deps/py/cocotb/libs/libcocotbvpi_icarus.so   sim_build/rtl/sim.vvp -fst   
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/workspace/scratch/1e765bfee7f3/deps/py/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1798112589
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /workspace/scratch/1e765bfee7f3/deps/py/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 12.0 (stable)
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running port_test.reload_and_run (1/1)
+34092651.00ns INFO     cocotb.regression                  port_test.reload_and_run passed
+34092651.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** port_test.reload_and_run       PASS    34092651.00          11.01    3097685.02  **
+                                                        **************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0           34092651.00          11.01    3096775.26  **
+                                                        **************************************************************************************
+PASS UART 9600 TX + RX + framing
+PASS UART 115200 TX + RX + framing
+PASS SPI 1000000 Hz transfer
+PASS SPI 100000 Hz transfer
+PASS I2C 7 transfers + stuck SCL
+PASS reset and disable during TX
+PASS invalidated memory

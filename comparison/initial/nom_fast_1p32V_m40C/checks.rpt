@@ -1,0 +1,140 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_fast_1p32V_m40C Corner ===================================
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: uio_oe[6] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                 10.000000   10.000000 v input external delay
+     1    0.003148    0.011182    0.001704   10.001704 v rst_n (in)
+                                                         rst_n (net)
+                      0.011183    0.000000   10.001704 v input2/A (sg13cmos5l_buf_1)
+     2    0.009667    0.026074    0.051276   10.052980 v input2/X (sg13cmos5l_buf_1)
+                                                         net2 (net)
+                      0.026090    0.000621   10.053601 v _08686_/B (sg13cmos5l_nand2_1)
+     1    0.004188    0.022052    0.028673   10.082274 ^ _08686_/Y (sg13cmos5l_nand2_1)
+                                                         _02659_ (net)
+                      0.022053    0.000291   10.082565 ^ _08697_/A (sg13cmos5l_buf_1)
+     6    0.067561    0.179751    0.160851   10.243416 ^ _08697_/X (sg13cmos5l_buf_1)
+                                                         _02660_ (net)
+                      0.179795    0.002506   10.245922 ^ _08708_/A (sg13cmos5l_buf_1)
+     3    0.057004    0.153101    0.184844   10.430766 ^ _08708_/X (sg13cmos5l_buf_1)
+                                                         _02661_ (net)
+                      0.153120    0.001520   10.432285 ^ fanout742/A (sg13cmos5l_buf_1)
+     8    0.086788    0.229756    0.232902   10.665187 ^ fanout742/X (sg13cmos5l_buf_1)
+                                                         net742 (net)
+                      0.229779    0.002032   10.667219 ^ _09407_/A (sg13cmos5l_buf_1)
+     3    0.020366    0.061586    0.126564   10.793783 ^ _09407_/X (sg13cmos5l_buf_1)
+                                                         _02718_ (net)
+                      0.061645    0.001807   10.795590 ^ fanout567/A (sg13cmos5l_buf_1)
+     8    0.074052    0.197249    0.180066   10.975657 ^ fanout567/X (sg13cmos5l_buf_1)
+                                                         net567 (net)
+                      0.200144    0.020114   10.995770 ^ _11985_/B1 (sg13cmos5l_a21oi_1)
+     1    0.003778    0.052986    0.054529   11.050299 v _11985_/Y (sg13cmos5l_a21oi_1)
+                                                         _02911_ (net)
+                      0.052986    0.000298   11.050596 v _11996_/B (sg13cmos5l_and2_1)
+     1    0.015558    0.039987    0.083207   11.133803 v _11996_/X (sg13cmos5l_and2_1)
+                                                         uio_oe[6] (net)
+                      0.040094    0.001638   11.135442 v uio_oe[6] (out)
+                                             11.135442   data arrival time
+
+                                 50.000000   50.000000   clock clk (rise edge)
+                                  0.000000   50.000000   clock network delay (propagated)
+                                 -0.250000   49.749996   clock uncertainty
+                                  0.000000   49.749996   clock reconvergence pessimism
+                                -10.000000   39.749996   output external delay
+                                             39.749996   data required time
+---------------------------------------------------------------------------------------------
+                                             39.749996   data required time
+                                            -11.135442   data arrival time
+---------------------------------------------------------------------------------------------
+                                             28.614555   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_fast_1p32V_m40C Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_fast_1p32V_m40C Corner ===================================
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+fanout376/X                               8     14     -6 (VIOLATED)
+fanout408/X                               8      9        (VIOLATED)
+
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+fanout373/X                             0.300000    0.306303   -0.006303 (VIOLATED)
+
+fanout370/X                             0.300000    0.302451   -0.002451 (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 32 unannotated drivers.
+ ui_in[3]
+ ui_in[4]
+ ui_in[5]
+ ui_in[6]
+ ui_in[7]
+ clkload0/X
+ clkload1/X
+ clkload10/X
+ clkload11/X
+ clkload12/X
+ clkload13/X
+ clkload14/X
+ clkload15/X
+ clkload16/X
+ clkload17/X
+ clkload18/X
+ clkload19/X
+ clkload2/X
+ clkload20/X
+ clkload21/X
+ clkload22/X
+ clkload23/X
+ clkload24/X
+ clkload25/Y
+ clkload26/Y
+ clkload3/X
+ clkload4/X
+ clkload5/X
+ clkload6/X
+ clkload7/X
+ clkload8/X
+ clkload9/X
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 2
+max cap violation count 2
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
